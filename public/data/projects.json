@@ -180,6 +180,32 @@
         "custom": []
       },
       "markdown": "docs/ober-bot.md"
+    },
+    {
+      "slug": "bobettethechessengine",
+      "title": "BobetteTheChessEngine",
+      "description": "A chess engine written in C++.",
+      "thumbnail": "images/bobettethechessengine-screenshot-2026-11-28-213909.png",
+      "year": 2026,
+      "status": "completed",
+      "visible": true,
+      "tags": [
+        "C++",
+        "AI",
+        "Vibe Coded"
+      ],
+      "links": {
+        "github": "",
+        "itch": "",
+        "video": "",
+        "custom": [
+          {
+            "title": "LiChess",
+            "url": "https://lichess.org/@/BobetteTheEngine"
+          }
+        ]
+      },
+      "markdown": "docs/bobettethechessengine.md"
     }
   ]
 }
